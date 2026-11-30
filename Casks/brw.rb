@@ -4,25 +4,25 @@ cask "brw" do
     run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{staged_path}}/brw"]
   end
 
-  version "0.37.2"
+  version "0.37.3"
 
   on_macos do
     on_arm do
-      sha256 "dd5aef564c1c672bba0fd53c29579f5d8309e8783212feca6b4ed898738ab0d5"
+      sha256 "498c9cbdeb993e661487b3dcffb93c7b13b1f16a64f35061f5d18f50a0c6d13e"
       url "https://github.com/jigsmiths/brw/releases/download/v#{version}/brw_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "f2fbe54b196165114581b1c561e75c446509b0cbc9edbd0064f9f70240eb01e8"
+      sha256 "03e203000ac308193ac6ccc787aba6567ace2c39e72bd1941b9f8f15b853d9b9"
       url "https://github.com/jigsmiths/brw/releases/download/v#{version}/brw_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "bc85a1a6b2f92f6377f21c6f675bf95b199ec22b2c519f506351826579e26202"
+      sha256 "72cb9c45b89723ae53e94bf6468b05ada8a33b4f06d7cd851d784cfb5f62880f"
       url "https://github.com/jigsmiths/brw/releases/download/v#{version}/brw_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "1d10b82c4b0e8b74ec560ab232d74fd0a251db685e492a51e2e0e8fe191265cc"
+      sha256 "4ea726bb44c3df3974fa607b2e1dd79ebbc6ec8473e75898ce11e33d9271e431"
       url "https://github.com/jigsmiths/brw/releases/download/v#{version}/brw_linux_amd64.tar.gz"
     end
   end
