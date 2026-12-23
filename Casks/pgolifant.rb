@@ -6,25 +6,25 @@ cask "pgolifant" do
     run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{staged_path}}/olifant"]
   end
 
-  version "0.2.0"
+  version "0.3.0"
 
   on_macos do
     on_arm do
-      sha256 "5b7df9dcd6778b08f50a74bdf4dfb40b826c62d1e4301cf9d85f7d85e3fbf15d"
+      sha256 "26b11a3f7b8402adf4a85dee43e7758a11199ec359682620339bb0696150648b"
       url "https://github.com/jigsmiths/pgolifant/releases/download/v#{version}/pgolifant_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "b8fe8c5af65b24ad4ac4aa9858a9247d6f91321b5746b2eecfff5c09510fdcd9"
+      sha256 "80daa549ad966b18b4c841d027631ddf02c77f3533c5284ae7d92bb961af1cf2"
       url "https://github.com/jigsmiths/pgolifant/releases/download/v#{version}/pgolifant_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "971994dec552e6282d7ea21b78cf445d9334027ec42fcfbffabead53a9e90045"
+      sha256 "6212e6f41f0165a913e66d1e43d73bbf95b7b421462228bc6636683795801df5"
       url "https://github.com/jigsmiths/pgolifant/releases/download/v#{version}/pgolifant_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "aa5619dc339dae1b4fe2d2cb3748954a9c0320183f984da4aa8e5b4be8a69735"
+      sha256 "9160581eb13d07f1dc64dd7fe0d6fa5a138c8dbc7359cea16e89934317f9036a"
       url "https://github.com/jigsmiths/pgolifant/releases/download/v#{version}/pgolifant_linux_amd64.tar.gz"
     end
   end
