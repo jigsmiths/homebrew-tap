@@ -4,25 +4,25 @@ cask "sitrep" do
     run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{staged_path}}/sitrep"]
   end
 
-  version "0.3.0"
+  version "0.4.0"
 
   on_macos do
     on_arm do
-      sha256 "80cc6276a2326c9a3de9efd23b2ed28712228c31849f9573c05a6beeaf031ec4"
+      sha256 "7c95f787e97087dc36faf28e693ff2d929e2768fbb886e7e93ded7fddaf441f2"
       url "https://github.com/jigsmiths/sitrep/releases/download/v#{version}/sitrep_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "f9e08308da50dfbc5ee43fe201b2963e4ab30aec09a2793d1be618bd74c6326b"
+      sha256 "356fd6dfbdf3e5874706fcfcdb37a0801eb6dee13b3ad946f274daf4ab8df864"
       url "https://github.com/jigsmiths/sitrep/releases/download/v#{version}/sitrep_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "c0f48dd48e42039ee98936ca8a429c03adb3b2866ea93f8e7665e2ca64facafc"
+      sha256 "c68daba913df0e1f18dc419860516bcf96abc08f16d48c31f2d841911ec8b31a"
       url "https://github.com/jigsmiths/sitrep/releases/download/v#{version}/sitrep_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "e3755b461604259c7a94ba9641c750aee97093829ae389fe428c0a97e6412a31"
+      sha256 "ec6b2f133e186b1141a2cb1573b914e7bea27169a44cc5f43b9c000d84944bf5"
       url "https://github.com/jigsmiths/sitrep/releases/download/v#{version}/sitrep_linux_amd64.tar.gz"
     end
   end
